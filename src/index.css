@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes float-blob-1 {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(50px, -70px) scale(1.15); }
+  66% { transform: translate(-30px, 40px) scale(0.9); }
+}
+
+@keyframes float-blob-2 {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(-60px, 50px) scale(1.1); }
+}
+
+@keyframes float-blob-3 {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  45% { transform: translate(40px, 60px) scale(0.95); }
+}
+
+.animate-float-1 {
+  animation: float-blob-1 18s infinite ease-in-out;
+}
+
+.animate-float-2 {
+  animation: float-blob-2 22s infinite ease-in-out;
+}
+
+.animate-float-3 {
+  animation: float-blob-3 26s infinite ease-in-out;
+}
+
+@keyframes playback-1 {
+  0%, 100% { height: 30%; }
+  40% { height: 85%; }
+  70% { height: 50%; }
+}
+
+@keyframes playback-2 {
+  0%, 100% { height: 85%; }
+  30% { height: 40%; }
+  60% { height: 100%; }
+}
+
+@keyframes playback-3 {
+  0%, 100% { height: 50%; }
+  50% { height: 95%; }
+  85% { height: 35%; }
+}
+
+@keyframes playback-4 {
+  0%, 100% { height: 95%; }
+  45% { height: 25%; }
+  75% { height: 75%; }
+}
+
+.animate-playback-1 {
+  animation: playback-1 1.2s ease-in-out infinite;
+}
+
+.animate-playback-2 {
+  animation: playback-2 1s ease-in-out infinite;
+}
+
+.animate-playback-3 {
+  animation: playback-3 1.4s ease-in-out infinite;
+}
+
+.animate-playback-4 {
+  animation: playback-4 0.8s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin 10s linear infinite;
+}
+
+/* Glassmorphism custom components */
+.glass-panel {
+  background: rgba(17, 17, 21, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 15px 45px -5px rgba(225, 29, 72, 0.12);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-header {
+  background: rgba(10, 10, 12, 0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-input {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: all 0.2s ease-in-out;
+}
+
+.glass-input:focus {
+  background: rgba(0, 0, 0, 0.45);
+  border-color: rgba(244, 63, 94, 0.4);
+  box-shadow: 0 0 12px rgba(244, 63, 94, 0.15);
+}
+
+/* Custom gorgeous scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(23, 23, 23, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(225, 29, 72, 0.5);
+}

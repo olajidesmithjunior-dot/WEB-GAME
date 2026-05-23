@@ -1,0 +1,6 @@
+{
+  "name": "MAESTRO",
+  "description": "Jeu de simulation de rap indépendant. Gérez votre carrière, écrivez des morceaux, achetez du matériel et devenez une légende du rap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
